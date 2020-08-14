@@ -6,7 +6,7 @@
 
 图论起源于一个非常经典的问题 -- 柯尼斯堡七桥问题。1738年，瑞典数学家欧拉(Leornhard Euler)解决了柯尼斯堡七桥问题。由此图论诞生，欧拉也成为图论的创始人。
 
-![image-20200730202653879](https://img-blog.csdnimg.cn/20200814093319351.png)
+![image-20200730202653879](https://img-blog.csdnimg.cn/20200814093319351.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2hldGVuZ2ppYW81MjM=,size_16,color_FFFFFF,t_70#pic_center)
 
 欧拉把问题的实质归于"一笔画"问题，即判断一个图是否能够遍历完所有的边(Edge)而没有重复，而柯
 
