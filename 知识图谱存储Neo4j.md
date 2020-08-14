@@ -6,7 +6,7 @@
 
 图论起源于一个非常经典的问题 -- 柯尼斯堡七桥问题。1738年，瑞典数学家欧拉(Leornhard Euler)解决了柯尼斯堡七桥问题。由此图论诞生，欧拉也成为图论的创始人。
 
-![image-20200730202653879](https://img-blog.csdnimg.cn/20200814093319351.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2hldGVuZ2ppYW81MjM=,size_16,color_FFFFFF,t_70#pic_center)
+![image-20200730202653879](https://www.natsumes.com/github-images/image-20200730202653879.png)
 
 欧拉把问题的实质归于"一笔画"问题，即判断一个图是否能够遍历完所有的边(Edge)而没有重复，而柯
 
@@ -24,19 +24,19 @@
 
 在图形理论中，我们可以使用圆表示一个节点，并且可以向里面添加键值对形式的数据。
 
-![image-20200730203647425](https://img-blog.csdnimg.cn/20200814093546672.png)
+![image-20200730203647425](https://www.natsumes.com/github-images/image-20200730203647425.png)
 
 ### 1.1.3 节点关系表达
 
 **简单关系表达**
 
-![image-20200730204209787](https://img-blog.csdnimg.cn/2020081409371084.png)
+![image-20200730204209787](https://www.natsumes.com/github-images/image-20200730204209787.png)
 
 在两个节点之间创建关系名称“跟随”，意思是Profile1跟随Profile2
 
 **复杂关系表达**
 
-![image-20200730204308703](https://img-blog.csdnimg.cn/2020081409371088.png)
+![image-20200730204308703](https://www.natsumes.com/github-images/image-20200730204308703.png)
 
 节点用关系连接，关系是单向或双向的
 
@@ -45,7 +45,7 @@
 
 ### 1.1.4 属性图模型规则
 
-![image-20200730205142299](https://img-blog.csdnimg.cn/20200814093710194.png)
+![image-20200730205142299](https://www.natsumes.com/github-images/image-20200730205142299.png)
 
 - 图表示节点，关系和属性中的数据
 - 节点和关系都可以包含属性
@@ -159,7 +159,7 @@ Key=值
 
 关系是图形数据库的另一个主要模块，它连接两个节点
 
-![image-20200730211358012](https://img-blog.csdnimg.cn/20200814093710179.png)
+![image-20200730211358012](https://www.natsumes.com/github-images/image-20200730211358012.png)
 
 start和end是两个不同的节点，Works-For是start和end节点之间的关系
 
@@ -233,7 +233,7 @@ MAC地址、手机IMEI号等进行关联分析。
   //将 dbms.connectors.default_listen_address=0.0.0.0 行的注释放开，允许外部远程访问
   ```
 
-  ![image-20200730212415826](https://img-blog.csdnimg.cn/20200814094349111.png)
+  ![image-20200730212415826](https://www.natsumes.com/github-images/image-20200730212415826.png)
 
 - 开放对应的访问端口
 
@@ -255,11 +255,11 @@ MAC地址、手机IMEI号等进行关联分析。
 
   默认账号：neo4j，密码：neo4j
 
-  ![image-20200731151509725](https://img-blog.csdnimg.cn/20200814094349487.png)
+  ![image-20200731151509725](https://www.natsumes.com/github-images/image-20200731151509725.png)
 
 #### 第二部分 Neo4j CQL
 
-![image-20200731183958093](https://img-blog.csdnimg.cn/20200814094453853.png)
+![image-20200731183958093](https://www.natsumes.com/github-images/image-20200731183958093.png)
 
 
 
