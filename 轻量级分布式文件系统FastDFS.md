@@ -57,7 +57,24 @@ FastDFS为互联网量身定制，充分考虑了冗余备份、负载均衡、�
 - 下载文件支持多线程方式，支持断点续传
 
 ### 1.5 FastDFS的构成
+![image-20200819161913913](https://www.natsumes.com/group1/M00/00/00/rBEACF884OSAF-aIAADAFzq-Wdo689.png)
+FastDFS由客户端(Client)、 跟踪服务器(Tracker Server)和存储服务器(Storage Server)构成。
 
+**客户端（client）**
+
+客户端（client），作为业务请求的发起方，通过专有接口，使用TCP/IP协议与跟踪器服务器或存储节点进行数据交互。
+
+**跟踪器（tracker）** 
+
+Trackerserver作用是负载均衡和调度，通过Tracker server在文件上传时可以根据一些策略找到Storage server提供文件上传服务。可以将tracker称为追踪服务器或调度服务器。
+
+跟踪器在访问上起负载均衡的作用。可以随时增加或下线而不会影响线上服务。
+
+**存储节点（storage）**
+
+Storageserver作用是文件存储，客户端上传的文件最终存储在Storage服务器上，Storage server没有实现自己的文件系统而是利用操作系统的文件系统来管理文件。可以将storage称为存储服务器。
+
+存储节点中的服务器均可以随时增加或下线而不会影响线上服务。
 ### 1.6 Linux下FastDFS安装
 
 #### 1.6.1 安装编译环境
@@ -198,6 +215,7 @@ fastdfs.tracker_servers = 192.168.211.136:22122
 ## 第二部分 FastDFS 系统架构和功能原理
 
 ### 2.1 架构详解
+![image-20200819161913913](https://www.natsumes.com/group1/M00/00/00/rBEACF884OSAF-aIAADAFzq-Wdo689.png)
 
 **storage server**：存储服务器（又称存储节点或数据服务器），文件和文件属性（meta data）都保存到存储服务器上。Storage server直接利用OS的文件系统调用管理文件。
 
